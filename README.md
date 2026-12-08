@@ -1,6 +1,6 @@
 # Smart NFC Emulator
 
-[Русский](README.ru.md) · [GPLv3](LICENSE)
+[Русский](README.ru.md) · [Download APK](https://github.com/0x91m0n/SmartNfcEmulator/releases/latest) · [GPLv3](LICENSE)
 
 Smart NFC Emulator is a rooted Android app that changes your phone's NFC UID when you enter or leave a geofence. You can also switch profiles from the app, a Quick Settings tile, or a home-screen widget.
 

@@ -1,6 +1,6 @@
 # Smart NFC Emulator
 
-[English](README.md) · [GPLv3](LICENSE)
+[English](README.md) · [Скачать APK](https://github.com/0x91m0n/SmartNfcEmulator/releases/latest) · [GPLv3](LICENSE)
 
 Smart NFC Emulator меняет NFC UID телефона при входе в геозону и выходе из неё. Профиль можно переключить и вручную: в приложении, с плитки быстрых настроек или с виджета.
 
