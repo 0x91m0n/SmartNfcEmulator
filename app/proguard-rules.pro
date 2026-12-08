@@ -1,0 +1,4 @@
+-keep class xyz.x91m0n.sne.geo.** { *; }
+-keep class xyz.x91m0n.sne.nfc.SneCardService { *; }
+-keep class xyz.x91m0n.sne.tile.SneTileService { *; }
+-keep class xyz.x91m0n.sne.widget.SneWidgetProvider { *; }

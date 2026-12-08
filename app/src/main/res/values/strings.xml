@@ -1,0 +1,240 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Smart NFC Emulator</string>
+    <string name="hce_service_desc">Smart NFC Emulator (SNE)</string>
+    <string name="hce_group_desc">Smart NFC UID Emulation</string>
+    <string name="tile_label">SNE NFC</string>
+    <string name="widget_label">SNE — Active Card</string>
+    <string name="widget_stock_title">SNE // STOCK</string>
+    <string name="widget_uid_random">UID // RANDOM</string>
+    <string name="widget_stop">STOP</string>
+    <string name="widget_swap">SWAP</string>
+    <string name="widget_reason_swap">Widget</string>
+    <string name="widget_reason_stop">Widget (Stop)</string>
+
+    <!-- Navigation -->
+    <string name="tab_cards">Cards</string>
+    <string name="tab_zones">Geofences</string>
+    <string name="tab_module">Module</string>
+    <string name="tab_settings">Settings</string>
+    <string name="cd_add_card">Add card</string>
+    <string name="cd_edit">Edit</string>
+    <string name="cd_delete">Delete</string>
+
+    <!-- Card Icons -->
+    <string name="icon_home">Intercom</string>
+    <string name="icon_university">Campus</string>
+    <string name="icon_work">Office</string>
+    <string name="icon_key">Key</string>
+    <string name="icon_transport">Transit</string>
+    <string name="icon_card">Card</string>
+
+    <!-- Demo Cards -->
+    <string name="demo_card_home">Intercom</string>
+    <string name="demo_card_uni">Campus Pass</string>
+
+    <!-- Zone Shapes -->
+    <string name="shape_circle">Circle</string>
+    <string name="shape_polygon">Freehand area</string>
+
+    <!-- Chip Vendors -->
+    <string name="vendor_auto">Auto-detect</string>
+    <string name="vendor_st">STMicroelectronics (ST21 / ST54J / ST54K)</string>
+    <string name="vendor_nxp">NXP Semiconductors (PN5xx / SN1xx / SN2xx)</string>
+    <string name="vendor_brcm_sec">Broadcom / Samsung S.LSI (Pixel / Galaxy)</string>
+    <string name="vendor_generic">Generic NCI (NFA_DM_START_UP_CFG)</string>
+
+    <!-- Themes -->
+    <string name="theme_nothing_dark_sub">OLED black, dot-matrix font, signature red</string>
+    <string name="theme_nothing_light_sub">Matte light, dot-matrix font, crisp borders</string>
+    <string name="theme_material_you_sub">Dynamic Android wallpaper colors (Material You)</string>
+    <string name="theme_cyber_terminal_sub">AMOLED black, dot-matrix font, neon phosphor</string>
+    <string name="theme_nord_frost_sub">Deep arctic slate with icy blue accent</string>
+    <string name="theme_tokyo_ember_sub">Midnight indigo with warm coral accent</string>
+
+    <!-- Languages -->
+    <string name="settings_language">LANGUAGE</string>
+    <string name="lang_system">System default</string>
+    <string name="lang_en">English</string>
+    <string name="lang_ru">Русский</string>
+
+    <!-- Onboarding -->
+    <string name="onboarding_skip">Skip</string>
+    <string name="onboarding_back">Back</string>
+    <string name="onboarding_next">NEXT</string>
+    <string name="onboarding_start">GET STARTED</string>
+    <string name="onboarding_slide0_desc">Emulate intercom keys, campus badges, and any UID cards directly from your phone. Cards switch automatically by geofence without draining battery.</string>
+    <string name="onboarding_slide1_title">CHOOSE THEME</string>
+    <string name="onboarding_slide1_subtitle">Tap any theme to preview immediately:</string>
+    <string name="onboarding_slide2_title">ONE MODULE FOREVER</string>
+    <string name="onboarding_slide2_desc">Open the Module tab and tap Build &amp; Install. SNE detects your NFC chip, builds a system overlay module, and needs just one reboot. Future APK updates never break it.</string>
+    <string name="onboarding_slide3_title">DRAW ZONES ON MAP</string>
+    <string name="onboarding_slide3_desc">The Geofences tab displays all your zones at once with overlap detection. Place circles or draw custom areas with your finger. Includes Quick Settings tile and widget with Stop.</string>
+
+    <!-- Cards Tab -->
+    <string name="active_card_header">ACTIVE CARD</string>
+    <string name="stock_nfc_header">STOCK NFC</string>
+    <string name="emulation_off">Emulation disabled</string>
+    <string name="stock_uid_desc">Random system UID (payments OK)</string>
+    <string name="btn_stop">Stop</string>
+    <string name="scan_prompt_active">Hold key/card against the back of your phone…</string>
+    <string name="scan_prompt_idle">Read physical key / card</string>
+    <string name="btn_scan_stop">STOP</string>
+    <string name="btn_scan_start">SCAN</string>
+    <string name="cards_empty">No cards yet. Tap SCAN above or + below to add a key or access pass.</string>
+    <string name="btn_active">ACTIVE</string>
+    <string name="btn_emulate">EMULATE</string>
+    <string name="new_card_default_name">New Card</string>
+
+    <!-- Card Editor Dialog -->
+    <string name="card_dialog_new">New NFC Card</string>
+    <string name="card_dialog_edit">Edit Card</string>
+    <string name="card_dialog_name_label">Name (Intercom / Campus / Office)</string>
+    <string name="card_dialog_uid_label">UID (4 / 7 / 10 bytes)</string>
+    <string name="card_dialog_sak_label">SAK (debug, optional)</string>
+    <string name="card_dialog_icon">Icon:</string>
+    <string name="card_dialog_color">Color:</string>
+    <string name="err_enter_name">Enter a name</string>
+    <string name="err_uid_length">UID must be 8, 14, or 20 hex characters</string>
+    <string name="btn_save">Save</string>
+    <string name="btn_cancel">Cancel</string>
+    <string name="dropdown_no_change">Do not change</string>
+
+    <!-- Map / Geofences Tab -->
+    <string name="map_me">Me</string>
+    <string name="map_perms">Access</string>
+    <string name="map_bg">BG</string>
+    <string name="map_circle">Circle</string>
+    <string name="map_draw">Draw</string>
+    <string name="map_drawing_now">Draw!</string>
+    <string name="map_hint_draw">Drag your finger across the map to outline the desired area</string>
+    <string name="map_hint_poly_ready">Outline ready (%1$d vertices). Tap Draw to redraw.</string>
+    <string name="map_hint_circle">Tap on the map to place the circle center</string>
+    <string name="map_draw_too_small">Draw a larger closed area with your finger</string>
+    <string name="map_overlap_warning">Overlaps with: %1$s</string>
+    <string name="map_zones_count">ZONES ON MAP: %1$d</string>
+    <string name="map_new_zone">NEW ZONE</string>
+    <string name="map_zone_default_name">Zone %1$d</string>
+    <string name="map_new_zone_marker">New zone</string>
+    <string name="map_snippet_polygon">Polygon</string>
+    <string name="map_snippet_circle">R=%1$dm</string>
+    <string name="map_card_polygon">Polygon</string>
+    <string name="map_card_circle">Circle • %1$d m</string>
+    <string name="map_enter_exit">In: %1$s • Out: %2$s</string>
+    <string name="btn_edit">Edit</string>
+    <string name="btn_delete">Delete</string>
+    <string name="map_circle_radius">Circle radius</string>
+    <string name="map_radius_meters">%1$d m</string>
+    <string name="map_area_ready">Area ready (%1$d vertices)</string>
+    <string name="map_area_not_drawn">Area not drawn yet</string>
+    <string name="btn_redraw">Redraw</string>
+    <string name="map_err_draw_first">Draw an area on the map first</string>
+    <string name="map_choose_cards">Select cards →</string>
+    <string name="zone_dialog_title">Geofence Settings</string>
+    <string name="zone_dialog_name_label">Name (Home / Campus / Office)</string>
+    <string name="zone_dialog_color">Map color:</string>
+    <string name="zone_dialog_enter_card">Card on ENTER</string>
+    <string name="zone_dialog_exit_card">Card on EXIT</string>
+    <string name="btn_save_zone">Save zone</string>
+    <string name="btn_back">Back</string>
+
+    <!-- Module Tab -->
+    <string name="module_title">SYSTEM MODULE</string>
+    <string name="module_desc">Built on-device from stock configs (%1$s). Install once — APK updates never reset the module.</string>
+    <string name="module_searching">detecting…</string>
+    <string name="module_status_checking">Checking…</string>
+    <string name="module_status_no_root">Root access not granted</string>
+    <string name="module_status_active">Active and ready</string>
+    <string name="module_status_pending_reboot">Installed — reboot required</string>
+    <string name="module_status_not_installed">SNE module is not installed yet</string>
+    <string name="module_btn_rebuild">REBUILD MODULE</string>
+    <string name="module_btn_install">BUILD &amp; INSTALL</string>
+    <string name="module_btn_reboot">REBOOT NOW</string>
+    <string name="module_btn_disable_legacy">Disable legacy modules (%1$s)</string>
+    <string name="module_btn_wallet">Wallet</string>
+    <string name="module_btn_refresh">Refresh</string>
+    <string name="module_btn_remove">Remove</string>
+    <string name="debug_chip_title">DEBUG // CHIP OVERRIDE</string>
+    <string name="debug_copy_github">Copy report for GitHub Issue</string>
+    <string name="snackbar_report_copied">Report copied (real UIDs masked)</string>
+    <string name="terminal_last_op">Last operation log</string>
+    <string name="terminal_hw_diag">Hardware &amp; module diagnostics</string>
+    <string name="terminal_history">Switch history</string>
+    <string name="btn_clear">Clear</string>
+    <string name="module_debug_hint">Enable Debug Mode in Settings for logs, manual chip selection, and GitHub issue reports.</string>
+
+    <!-- Settings Tab -->
+    <string name="settings_appearance">APPEARANCE (6 THEMES)</string>
+    <string name="settings_behavior">BEHAVIOR</string>
+    <string name="settings_auto_wallet">Auto-set SNE as default wallet on swap</string>
+    <string name="settings_auto_wallet_desc">Keep OFF to avoid overriding Google Wallet or banking apps</string>
+    <string name="settings_notify_swap">Notify on auto-switch</string>
+    <string name="settings_debounce">Geofence debounce: %1$d s</string>
+    <string name="settings_flp_window">FLP batch window (battery): %1$d s</string>
+    <string name="settings_backup">BACKUP (JSON)</string>
+    <string name="btn_export">Export</string>
+    <string name="btn_import">Import</string>
+    <string name="settings_system">SYSTEM</string>
+    <string name="settings_debug_mode">Debug Mode</string>
+    <string name="settings_debug_desc">Logs, manual chip override, and GitHub report</string>
+    <string name="settings_replay_onboarding">Show onboarding again</string>
+    <string name="snackbar_debug_on">Debug mode enabled</string>
+    <string name="snackbar_debug_off">Debug mode disabled</string>
+
+    <!-- Status / ViewModel / Services -->
+    <string name="status_ready">Ready</string>
+    <string name="status_scan_on">Scanner active: hold key to phone back</string>
+    <string name="status_scan_off">Scanner disabled</string>
+    <string name="status_uid_scanned">Scanned UID: %1$s</string>
+    <string name="status_card_saved">Card %1$s saved</string>
+    <string name="status_card_deleted">Card deleted</string>
+    <string name="status_activating">Activating %1$s…</string>
+    <string name="status_restoring_stock">Restoring stock NFC…</string>
+    <string name="status_building_module">Building SNE module from system configs…</string>
+    <string name="status_zone_saved">Zone %1$s saved</string>
+    <string name="status_zone_deleted">Zone deleted</string>
+    <string name="status_backup_exported">Backup saved to JSON</string>
+    <string name="status_backup_export_err">Export failed: %1$s</string>
+    <string name="status_backup_imported">Imported: %1$d cards, %2$d zones</string>
+    <string name="status_backup_import_err">Import failed: %1$s</string>
+    <string name="err_open_file">Failed to open file</string>
+    <string name="err_read_file">Failed to read file</string>
+    <string name="err_location_unavailable">Location unavailable — enable GPS</string>
+    <string name="err_location_failed">Location error: %1$s</string>
+    <string name="log_manual">Manual</string>
+
+    <!-- Tile / Geofence / Worker / Root Controller -->
+    <string name="tile_switching">Switching…</string>
+    <string name="tile_stock">Stock</string>
+    <string name="tile_log_label">Tile</string>
+    <string name="geo_no_active">No active geofences</string>
+    <string name="geo_synced">Geofences synced: %1$d</string>
+    <string name="geo_sync_err">Geofence error: %1$s</string>
+    <string name="geo_enter">Enter</string>
+    <string name="geo_exit">Exit</string>
+    <string name="geo_default_reason">Geofence</string>
+    <string name="notif_channel_name">SNE Auto-Switch</string>
+
+    <string name="root_no_access">No root access</string>
+    <string name="root_no_module">Active module not found</string>
+    <string name="root_no_module_hint">Open Module tab and tap Build &amp; Install.</string>
+    <string name="root_no_config_matched">No config matched for patching</string>
+    <string name="root_card_active">Active: %1$s (%2$s)</string>
+    <string name="root_module_not_mounted">Module not mounted — reboot your device</string>
+    <string name="root_restart_failed">NFC restart failed</string>
+    <string name="root_exception">Exception: %1$s</string>
+    <string name="root_module_files_missing">Module files not found</string>
+    <string name="root_stock_restored">Emulation stopped — stock UID restored</string>
+    <string name="root_restore_err">Restore failed: %1$s</string>
+    <string name="root_wallet_set">SNE set as default wallet</string>
+    <string name="root_error">Error</string>
+
+    <string name="mod_no_configs">No libnfc*.conf files found</string>
+    <string name="mod_create_err">Failed to create module</string>
+    <string name="mod_copy_err">Failed to copy config files</string>
+    <string name="mod_built_reboot">SNE module built (%1$d files, %2$s) — reboot required</string>
+    <string name="mod_legacy_disabled">Legacy modules disabled — reboot device</string>
+    <string name="mod_marked_remove">SNE module marked for removal on reboot</string>
+    <string name="mod_rebooting">Rebooting…</string>
+    <string name="mod_reboot_err">Reboot failed</string>
+</resources>

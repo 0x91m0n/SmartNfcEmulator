@@ -1,0 +1,240 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Smart NFC Emulator</string>
+    <string name="hce_service_desc">Smart NFC Emulator (SNE)</string>
+    <string name="hce_group_desc">Эмуляция NFC UID (SNE)</string>
+    <string name="tile_label">SNE NFC</string>
+    <string name="widget_label">SNE — Активная карта</string>
+    <string name="widget_stock_title">SNE // СТОК</string>
+    <string name="widget_uid_random">UID // RANDOM</string>
+    <string name="widget_stop">СТОП</string>
+    <string name="widget_swap">SWAP</string>
+    <string name="widget_reason_swap">Виджет</string>
+    <string name="widget_reason_stop">Виджет (Стоп)</string>
+
+    <!-- Navigation -->
+    <string name="tab_cards">Карты</string>
+    <string name="tab_zones">Геозоны</string>
+    <string name="tab_module">Модуль</string>
+    <string name="tab_settings">Настройки</string>
+    <string name="cd_add_card">Добавить карту</string>
+    <string name="cd_edit">Изменить</string>
+    <string name="cd_delete">Удалить</string>
+
+    <!-- Card Icons -->
+    <string name="icon_home">Домофон</string>
+    <string name="icon_university">ВУЗ</string>
+    <string name="icon_work">Офис</string>
+    <string name="icon_key">Ключ</string>
+    <string name="icon_transport">Проездной</string>
+    <string name="icon_card">Карта</string>
+
+    <!-- Demo Cards -->
+    <string name="demo_card_home">Домофон</string>
+    <string name="demo_card_uni">Пропуск ВУЗ</string>
+
+    <!-- Zone Shapes -->
+    <string name="shape_circle">Круг</string>
+    <string name="shape_polygon">Свободная область</string>
+
+    <!-- Chip Vendors -->
+    <string name="vendor_auto">Автоопределение</string>
+    <string name="vendor_st">STMicroelectronics (ST21 / ST54J / ST54K)</string>
+    <string name="vendor_nxp">NXP Semiconductors (PN5xx / SN1xx / SN2xx)</string>
+    <string name="vendor_brcm_sec">Broadcom / Samsung S.LSI (Pixel / Galaxy)</string>
+    <string name="vendor_generic">Универсальный NCI (NFA_DM_START_UP_CFG)</string>
+
+    <!-- Themes -->
+    <string name="theme_nothing_dark_sub">OLED чёрный, матричный шрифт, фирменный красный</string>
+    <string name="theme_nothing_light_sub">Матовый светлый, матричный шрифт, чёткие рамки</string>
+    <string name="theme_material_you_sub">Динамические цвета обоев Android (Dynamic Color)</string>
+    <string name="theme_cyber_terminal_sub">AMOLED чёрный, матричный шрифт, неоновый фосфор</string>
+    <string name="theme_nord_frost_sub">Глубокий арктический сланец и ледяной голубой</string>
+    <string name="theme_tokyo_ember_sub">Ночной индиго с тёплым коралловым акцентом</string>
+
+    <!-- Languages -->
+    <string name="settings_language">ЯЗЫК / LANGUAGE</string>
+    <string name="lang_system">Как в системе</string>
+    <string name="lang_en">English</string>
+    <string name="lang_ru">Русский</string>
+
+    <!-- Onboarding -->
+    <string name="onboarding_skip">Пропустить</string>
+    <string name="onboarding_back">Назад</string>
+    <string name="onboarding_next">ДАЛЕЕ</string>
+    <string name="onboarding_start">ПОГНАЛИ</string>
+    <string name="onboarding_slide0_desc">Эмулируй домофон, пропуск в ВУЗ и любые UID-карты прямо с телефона. Карты сами переключаются по геозонам, не нагружая батарею.</string>
+    <string name="onboarding_slide1_title">ВЫБЕРИ ТЕМУ</string>
+    <string name="onboarding_slide1_subtitle">Нажми на любую — интерфейс обновится сразу:</string>
+    <string name="onboarding_slide2_title">ОДИН МОДУЛЬ НАВСЕГДА</string>
+    <string name="onboarding_slide2_desc">Открой вкладку «Модуль» и нажми «Собрать». SNE сам определит чип, соберёт системный модуль и попросит одну перезагрузку. Дальше обновления ставятся обычным APK.</string>
+    <string name="onboarding_slide3_title">РИСУЙ ЗОНЫ НА КАРТЕ</string>
+    <string name="onboarding_slide3_desc">На вкладке «Геозоны» видны сразу все твои зоны с контролем пересечений. Ставь круги или обводи кварталы прямо пальцем. Плюс в шторке ждёт плитка и виджет со «Стопом».</string>
+
+    <!-- Cards Tab -->
+    <string name="active_card_header">АКТИВНАЯ КАРТА</string>
+    <string name="stock_nfc_header">СТОКОВЫЙ NFC</string>
+    <string name="emulation_off">Эмуляция выключена</string>
+    <string name="stock_uid_desc">Случайный системный UID (оплата OK)</string>
+    <string name="btn_stop">Стоп</string>
+    <string name="scan_prompt_active">Приложи ключ к спинке телефона…</string>
+    <string name="scan_prompt_idle">Считать физический ключ / карту</string>
+    <string name="btn_scan_stop">СТОП</string>
+    <string name="btn_scan_start">СКАН</string>
+    <string name="cards_empty">Список карт пуст. Нажми «СКАН» сверху или «+» внизу, чтобы добавить домофон или пропуск.</string>
+    <string name="btn_active">АКТИВНА</string>
+    <string name="btn_emulate">ЭМУЛИРОВАТЬ</string>
+    <string name="new_card_default_name">Новая карта</string>
+
+    <!-- Card Editor Dialog -->
+    <string name="card_dialog_new">Новая NFC-карта</string>
+    <string name="card_dialog_edit">Редактировать карту</string>
+    <string name="card_dialog_name_label">Название (Домофон / ВУЗ)</string>
+    <string name="card_dialog_uid_label">UID (4 / 7 / 10 байт)</string>
+    <string name="card_dialog_sak_label">SAK (debug, опц.)</string>
+    <string name="card_dialog_icon">Иконка:</string>
+    <string name="card_dialog_color">Цвет:</string>
+    <string name="err_enter_name">Укажи название</string>
+    <string name="err_uid_length">UID должен содержать 8, 14 или 20 hex-символов</string>
+    <string name="btn_save">Сохранить</string>
+    <string name="btn_cancel">Отмена</string>
+    <string name="dropdown_no_change">Не менять</string>
+
+    <!-- Map / Geofences Tab -->
+    <string name="map_me">Я</string>
+    <string name="map_perms">Доступ</string>
+    <string name="map_bg">Фон</string>
+    <string name="map_circle">Круг</string>
+    <string name="map_draw">Обвести</string>
+    <string name="map_drawing_now">Рисуй!</string>
+    <string name="map_hint_draw">Проведи пальцем по карте, чтобы обвести нужную территорию</string>
+    <string name="map_hint_poly_ready">Контур готов (%1$d вершин). Нажми «Обвести» для перерисовки.</string>
+    <string name="map_hint_circle">Тапни на карте, чтобы поставить центр круга</string>
+    <string name="map_draw_too_small">Обведи более крупную область замкнутым движением</string>
+    <string name="map_overlap_warning">Пересекается с: %1$s</string>
+    <string name="map_zones_count">ЗОН НА КАРТЕ: %1$d</string>
+    <string name="map_new_zone">НОВАЯ ЗОНА</string>
+    <string name="map_zone_default_name">Зона %1$d</string>
+    <string name="map_new_zone_marker">Новая зона</string>
+    <string name="map_snippet_polygon">Полигон</string>
+    <string name="map_snippet_circle">R=%1$dм</string>
+    <string name="map_card_polygon">Полигон</string>
+    <string name="map_card_circle">Круг • %1$d м</string>
+    <string name="map_enter_exit">Вход: %1$s • Выход: %2$s</string>
+    <string name="btn_edit">Изменить</string>
+    <string name="btn_delete">Удалить</string>
+    <string name="map_circle_radius">Радиус круга</string>
+    <string name="map_radius_meters">%1$d м</string>
+    <string name="map_area_ready">Область готова (%1$d вершин)</string>
+    <string name="map_area_not_drawn">Область ещё не нарисована</string>
+    <string name="btn_redraw">Перерисовать</string>
+    <string name="map_err_draw_first">Сначала обведи область пальцем на карте</string>
+    <string name="map_choose_cards">Выбрать карты →</string>
+    <string name="zone_dialog_title">Параметры геозоны</string>
+    <string name="zone_dialog_name_label">Название (Дом / ВУЗ / Работа)</string>
+    <string name="zone_dialog_color">Цвет на карте:</string>
+    <string name="zone_dialog_enter_card">Карта при ВХОДЕ в зону</string>
+    <string name="zone_dialog_exit_card">Карта при ВЫХОДЕ из зоны</string>
+    <string name="btn_save_zone">Сохранить зону</string>
+    <string name="btn_back">Назад</string>
+
+    <!-- Module Tab -->
+    <string name="module_title">СИСТЕМНЫЙ МОДУЛЬ</string>
+    <string name="module_desc">Собирается на телефоне из заводских конфигов (%1$s). Достаточно установить один раз — обновления APK модуль не сбрасывают.</string>
+    <string name="module_searching">поиск…</string>
+    <string name="module_status_checking">Проверка…</string>
+    <string name="module_status_no_root">Root не выдан</string>
+    <string name="module_status_active">Активен и готов к работе</string>
+    <string name="module_status_pending_reboot">Установлен — требуется перезагрузка</string>
+    <string name="module_status_not_installed">Модуль SNE ещё не установлен</string>
+    <string name="module_btn_rebuild">ПЕРЕСОБРАТЬ МОДУЛЬ</string>
+    <string name="module_btn_install">СОБРАТЬ И УСТАНОВИТЬ</string>
+    <string name="module_btn_reboot">ПЕРЕЗАГРУЗИТЬ СЕЙЧАС</string>
+    <string name="module_btn_disable_legacy">Отключить старые модули (%1$s)</string>
+    <string name="module_btn_wallet">Кошелёк</string>
+    <string name="module_btn_refresh">Обновить</string>
+    <string name="module_btn_remove">Удалить</string>
+    <string name="debug_chip_title">DEBUG // ОТЛАДКА ЧИПА</string>
+    <string name="debug_copy_github">Скопировать отчёт для GitHub Issue</string>
+    <string name="snackbar_report_copied">Отчёт скопирован (реальные UID скрыты)</string>
+    <string name="terminal_last_op">Лог последней операции</string>
+    <string name="terminal_hw_diag">Диагностика железа и модуля</string>
+    <string name="terminal_history">История переключений</string>
+    <string name="btn_clear">Очистить</string>
+    <string name="module_debug_hint">Для логов, ручного выбора чипа и экспорта отчёта в GitHub включи «Режим отладки» в Настройках.</string>
+
+    <!-- Settings Tab (RU: keeps Mir Pay mention) -->
+    <string name="settings_appearance">ОФОРМЛЕНИЕ (6 ТЕМ)</string>
+    <string name="settings_behavior">ПОВЕДЕНИЕ</string>
+    <string name="settings_auto_wallet">Авто-кошелёк SNE при свапе</string>
+    <string name="settings_auto_wallet_desc">Оставь выключенным, чтобы не перебивать Mir Pay / банковский кошелёк</string>
+    <string name="settings_notify_swap">Уведомление при автосвапе</string>
+    <string name="settings_debounce">Антидребезг геозоны: %1$d сек</string>
+    <string name="settings_flp_window">Окно FLP (батарея): %1$d сек</string>
+    <string name="settings_backup">БЭКАП (JSON)</string>
+    <string name="btn_export">Экспорт</string>
+    <string name="btn_import">Импорт</string>
+    <string name="settings_system">СИСТЕМА</string>
+    <string name="settings_debug_mode">Режим отладки (Debug)</string>
+    <string name="settings_debug_desc">Логи, ручной выбор чипа и отчёт для GitHub</string>
+    <string name="settings_replay_onboarding">Показать мини-обучение снова</string>
+    <string name="snackbar_debug_on">Режим отладки включён</string>
+    <string name="snackbar_debug_off">Режим отладки выключен</string>
+
+    <!-- Status / ViewModel / Services -->
+    <string name="status_ready">Готов к работе</string>
+    <string name="status_scan_on">Сканер активен: приложи ключ к спинке</string>
+    <string name="status_scan_off">Сканер выключен</string>
+    <string name="status_uid_scanned">Считан UID: %1$s</string>
+    <string name="status_card_saved">Карта «%1$s» сохранена</string>
+    <string name="status_card_deleted">Карта удалена</string>
+    <string name="status_activating">Активирую %1$s…</string>
+    <string name="status_restoring_stock">Сбрасываю на сток…</string>
+    <string name="status_building_module">Собираю модуль SNE из системных конфигов…</string>
+    <string name="status_zone_saved">Зона «%1$s» сохранена</string>
+    <string name="status_zone_deleted">Зона удалена</string>
+    <string name="status_backup_exported">Бэкап сохранён в JSON</string>
+    <string name="status_backup_export_err">Ошибка экспорта: %1$s</string>
+    <string name="status_backup_imported">Импортировано: %1$d карт, %2$d зон</string>
+    <string name="status_backup_import_err">Ошибка импорта: %1$s</string>
+    <string name="err_open_file">Ошибка открытия файла</string>
+    <string name="err_read_file">Ошибка чтения файла</string>
+    <string name="err_location_unavailable">Координаты не получены — включи GPS</string>
+    <string name="err_location_failed">Ошибка геолокации: %1$s</string>
+    <string name="log_manual">Вручную</string>
+
+    <!-- Tile / Geofence / Worker / Root Controller -->
+    <string name="tile_switching">Переключаю…</string>
+    <string name="tile_stock">Сток</string>
+    <string name="tile_log_label">Плитка</string>
+    <string name="geo_no_active">Активных геозон нет</string>
+    <string name="geo_synced">Синхронизировано геозон: %1$d</string>
+    <string name="geo_sync_err">Ошибка геозон: %1$s</string>
+    <string name="geo_enter">Вход</string>
+    <string name="geo_exit">Выход</string>
+    <string name="geo_default_reason">Геозона</string>
+    <string name="notif_channel_name">Автопереключение SNE</string>
+
+    <string name="root_no_access">Нет root-доступа</string>
+    <string name="root_no_module">Активный модуль не найден</string>
+    <string name="root_no_module_hint">Открой «Модуль» и нажми «Собрать и установить».</string>
+    <string name="root_no_config_matched">Ни один конфиг не подошёл для патча</string>
+    <string name="root_card_active">Активна «%1$s» (%2$s)</string>
+    <string name="root_module_not_mounted">Модуль не смонтирован — перезагрузи телефон</string>
+    <string name="root_restart_failed">Ошибка рестарта NFC</string>
+    <string name="root_exception">Исключение: %1$s</string>
+    <string name="root_module_files_missing">Файлы модуля не найдены</string>
+    <string name="root_stock_restored">Эмуляция остановлена — стоковый UID</string>
+    <string name="root_restore_err">Ошибка сброса: %1$s</string>
+    <string name="root_wallet_set">SNE назначен кошельком по умолчанию</string>
+    <string name="root_error">Ошибка</string>
+
+    <string name="mod_no_configs">Не найдены libnfc*.conf</string>
+    <string name="mod_create_err">Ошибка создания модуля</string>
+    <string name="mod_copy_err">Не удалось скопировать конфиги</string>
+    <string name="mod_built_reboot">Модуль SNE собран (%1$d файла, %2$s) — нужна перезагрузка</string>
+    <string name="mod_legacy_disabled">Старые модули отключены — перезагрузи телефон</string>
+    <string name="mod_marked_remove">Модуль SNE помечен на удаление при перезагрузке</string>
+    <string name="mod_rebooting">Перезагружаю…</string>
+    <string name="mod_reboot_err">Ошибка ребута</string>
+</resources>
