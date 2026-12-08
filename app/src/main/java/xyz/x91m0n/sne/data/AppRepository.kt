@@ -252,8 +252,8 @@ class AppRepository private constructor(context: Context) {
                 GeoPointDto(po.getDouble("lat"), po.getDouble("lon"))
             },
             colorHex = o.optString("colorHex", "#D71921"),
-            enterCardId = if (o.isNull("enterCardId")) null else o.optString("enterCardId"),
-            exitCardId = if (o.isNull("exitCardId")) null else o.optString("exitCardId"),
+            enterCardId = if (o.isNull("enterCardId")) null else o.optString("enterCardId", null),
+            exitCardId = if (o.isNull("exitCardId")) null else o.optString("exitCardId", null),
             enabled = o.optBoolean("enabled", true)
         )
     }

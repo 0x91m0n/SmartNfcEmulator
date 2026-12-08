@@ -59,10 +59,12 @@
 
         <receiver
             android:name=".widget.SneWidgetProvider"
-            android:exported="false"
+            android:exported="true"
             android:label="@string/widget_label">
             <intent-filter>
                 <action android:name="android.appwidget.action.APPWIDGET_UPDATE" />
+                <action android:name="xyz.x91m0n.sne.ACTION_NEXT_CARD" />
+                <action android:name="xyz.x91m0n.sne.ACTION_STOP_EMU" />
             </intent-filter>
             <meta-data
                 android:name="android.appwidget.provider"
@@ -81,7 +83,7 @@
         <receiver
             android:name=".geo.BootReceiver"
             android:enabled="true"
-            android:exported="false">
+            android:exported="true">
             <intent-filter>
                 <action android:name="android.intent.action.BOOT_COMPLETED" />
                 <action android:name="android.intent.action.MY_PACKAGE_REPLACED" />

@@ -34,7 +34,6 @@ import androidx.compose.ui.graphics.drawscope.Stroke
 import androidx.compose.ui.graphics.vector.ImageVector
 import androidx.compose.ui.input.pointer.pointerInput
 import androidx.compose.ui.platform.LocalContext
-import androidx.compose.ui.platform.LocalUriHandler
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.text.font.FontFamily
 import androidx.compose.ui.text.font.FontWeight
@@ -142,10 +141,11 @@ fun ZonesMapTab(
     onOpenBattery: () -> Unit
 ) {
     val context = LocalContext.current
-    val uriHandler = LocalUriHandler.current
     val lifecycleOwner = LocalLifecycleOwner.current
     val visuals = LocalSneVisuals.current
     val cs = MaterialTheme.colorScheme
+
+    LaunchedEffect(Unit) { Configuration.getInstance().userAgentValue = context.packageName }
 
     var editingDraft by remember { mutableStateOf<GeoZone?>(null) }
     var isDrawingFreehand by remember { mutableStateOf(false) }
@@ -161,7 +161,6 @@ fun ZonesMapTab(
     val errDrawFirstText = stringResource(R.string.map_err_draw_first)
 
     val mapView = remember {
-        Configuration.getInstance().userAgentValue = context.packageName
         MapView(context).apply {
             setTileSource(TileSourceFactory.MAPNIK)
             setMultiTouchControls(true)
@@ -430,21 +429,8 @@ fun ZonesMapTab(
             }
         }
 
-        Surface(
-            onClick = { uriHandler.openUri("https://www.openstreetmap.org/copyright") },
-            modifier = Modifier.align(Alignment.BottomEnd).padding(end = 12.dp, bottom = 4.dp),
-            color = cs.surface,
-            shape = RoundedCornerShape(6.dp)
-        ) {
-            Text(
-                text = "© OpenStreetMap contributors",
-                modifier = Modifier.padding(horizontal = 8.dp, vertical = 4.dp),
-                fontSize = 11.sp
-            )
-        }
-
         if (editingDraft == null) {
-            Column(modifier = Modifier.align(Alignment.BottomCenter).fillMaxWidth().padding(start = 12.dp, end = 12.dp, bottom = 42.dp), verticalArrangement = Arrangement.spacedBy(10.dp)) {
+            Column(modifier = Modifier.align(Alignment.BottomCenter).fillMaxWidth().padding(12.dp), verticalArrangement = Arrangement.spacedBy(10.dp)) {
                 Row(modifier = Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.SpaceBetween, verticalAlignment = Alignment.CenterVertically) {
                     Surface(color = cs.surface.copy(alpha = 0.9f), shape = RoundedCornerShape(999.dp), border = BorderStroke(1.dp, cs.outline)) {
                         Text(stringResource(R.string.map_zones_count, zones.size), color = cs.onSurfaceVariant, fontFamily = FontFamily.Monospace, fontSize = 10.sp, fontWeight = FontWeight.Bold, modifier = Modifier.padding(horizontal = 10.dp, vertical = 6.dp))
@@ -519,7 +505,7 @@ fun ZonesMapTab(
             }
         } else {
             val draft = editingDraft!!
-            Surface(color = cs.surface.copy(alpha = 0.96f), shape = RoundedCornerShape(20.dp), border = BorderStroke(1.dp, cs.outline), modifier = Modifier.align(Alignment.BottomCenter).fillMaxWidth().padding(start = 10.dp, end = 10.dp, bottom = 42.dp)) {
+            Surface(color = cs.surface.copy(alpha = 0.96f), shape = RoundedCornerShape(20.dp), border = BorderStroke(1.dp, cs.outline), modifier = Modifier.align(Alignment.BottomCenter).fillMaxWidth().padding(10.dp)) {
                 Column(modifier = Modifier.padding(14.dp), verticalArrangement = Arrangement.spacedBy(8.dp)) {
                     if (draft.shape == ZoneShape.CIRCLE) {
                         Row(modifier = Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.SpaceBetween, verticalAlignment = Alignment.CenterVertically) {
